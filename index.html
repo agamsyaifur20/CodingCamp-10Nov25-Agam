@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <div class="top-bar">
+      <h1 class="title">Agam's To-Do List</h1>
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">🌙</button>
+    </div>
+
+    <form id="todoForm" class="form-row">
+      <input type="text" id="todoInput" placeholder="Your task..." />
+      <input type="date" id="dateInput" />
+      <button type="submit" class="btn-add">Add</button>
+    </form>
+
+    <div class="toolbar">
+      <select id="filterSelect" class="filter-select">
+        <option value="all">All</option>
+        <option value="today">Today</option>
+        <option value="upcoming">Upcoming</option>
+        <option value="completed">Completed</option>
+      </select>
+
+      <div class="right-tools">
+        <button id="deleteAllBtn" class="btn delete-all">DELETE ALL</button>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table class="todo-table" aria-label="Todo table">
+        <thead>
+          <tr>
+            <th>TASK</th>
+            <th>DUE DATE</th>
+            <th>STATUS</th>
+            <th>ACTIONS</th>
+          </tr>
+        </thead>
+        <tbody id="todoBody">
+          <tr id="emptyRow">
+            <td colspan="4" class="empty">No task found</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
